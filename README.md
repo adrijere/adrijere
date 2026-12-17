@@ -1,41 +1,27 @@
-### Hi there 👋
+### Jérémy Mathon
 
-Hi and welcome to my profile!
-I'm Jérémy, a 🇫🇷 developer who's currently working at **Lindy**, San Francisco.
+Founding Engineer at a neurotech lab in Paris. Building AI agents and tools to help researchers and engineers move faster.
 
-I am a JavaScript fanatic and a MVP builder. I've been developing in JS since I was a teenager.
+Previously at [Lindy](https://lindy.ai) in San Francisco and part of the founding team at [Topo](https://topo.io) (YC W24) and [Hivebrite](https://hivebrite.io/).
 
-I always work as FullStack developer in different startups around the world. 
-I often work remotely and know how to work with a remote team!
-When I'm not pushing commits or debugging some Promises, I'm probably making coffee.
+I've been writing JavaScript since I was a teenager. These days, I'm mostly curious about AI agents, developer productivity and neuroscience. I write about what I learn at [jeremymathon.com](https://jeremymathon.com).
 
-I worked with VueJS, Rails and Golang during my previous experiences.
-I'm now focusing on React, NextJS, NestJS, Python.
+**What I'm working on**
 
-🌱 Currently, I'm learning Python.
+- 🧠 Bringing AI into the daily workflows of a neurotech lab.
+- ⚽ [Football Creator Studio](https://soccer.jeremymathon.com) — turning football data into broadcast-ready visuals for content creators.
+- 🎹 **Etude** — a native macOS app I'm building to help me learn piano.
+- 🎮 [Prompt Football Manager](https://github.com/adrijere/promptball-manager) — a football management game where you coach your team through natural language.
+- ✍️ Writing on [my blog](https://jeremymathon.com/blog) — most recently, [Learning to speak researcher](https://jeremymathon.com/blog/learning-to-speak-researcher).
 
-📫 Reach me directly on my [Twitter](https://twitter.com/MPefi).
+**Stack I'm using a lot lately**
 
-### Side projects I'm proud of
+TypeScript · Python · React · Next.js · Node.js · PostgreSQL · MongoDB · Temporal · Claude Code · Codex
 
-| Project | Language |
-| --- | --- |
-| [Spartan Winner](https://spartanwinner.com/) | VueJS / NodeJS |
-| [GetWazabi](https://www.getwazabi.com/) | ReactJS / NodeJS |
-| [Sponseasy](https://sponseasy.com/) | ReactJS / Ruby on Rails |
+**When I'm offline**
 
+Probably making coffee, playing Football Manager or figuring out how to play piano with both hands.
 
-<!--
-**adrijere/adrijere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Paris, France · [Website](https://jeremymathon.com) · [X](https://x.com/MPefi) · [LinkedIn](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-mathon-a32186102/) · [Book a call](https://cal.com/jeremy-mathon-1bq9lp/30min)
